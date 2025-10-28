@@ -91,7 +91,7 @@ const Footer = () => {
           >
             <h4 className="text-lg font-semibold mb-4">Get In Touch</h4>
             <div className="text-gray-400 space-y-2">
-              <p>yourname@email.com</p>
+              <p>pasinduruksamarakoon@gmail.com</p>
               <p>+94 71 7500 430</p>
               <p>Colombo, Sri Lanka</p>
             </div>

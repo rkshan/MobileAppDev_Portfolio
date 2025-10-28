@@ -20,6 +20,14 @@ const Hero = () => {
     return () => clearInterval(typingInterval);
   }, []);
 
+  const scrollToProjects = (e) => {
+    e.preventDefault();
+    const projectsSection = document.getElementById('projects');
+    if (projectsSection) {
+      projectsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
     <section id="home" className="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900">
       <div className="container mx-auto px-6 py-20">
@@ -135,15 +143,16 @@ const Hero = () => {
           >
             <motion.a
               href="#projects"
+              onClick={scrollToProjects}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="px-8 py-3 bg-blue-600 text-white rounded-full font-semibold hover:bg-blue-700 transition-colors duration-200"
+              className="px-8 py-3 bg-blue-600 text-white rounded-full font-semibold hover:bg-blue-700 transition-colors duration-200 cursor-pointer"
             >
               View My Work
             </motion.a>
             <motion.a
-              href="/cv.pdf"
-              download="Rukshan_Samarakoon_CV.pdf"
+              href="/RukshanCV.pdf"
+              download="RukshanCV.pdf"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="px-8 py-3 border-2 border-blue-400 text-blue-400 rounded-full font-semibold hover:bg-blue-400 hover:text-slate-900 transition-all duration-200"
